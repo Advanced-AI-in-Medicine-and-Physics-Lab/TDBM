@@ -181,7 +181,7 @@ whose `neighbor_num` matches the one it was trained with.
 
 | Flag | Effect |
 | --- | --- |
-| `--mode multicrop` | Runs an `n x n` grid of overlapping crops and fuses the residuals with a pixel-wise minimum. Preserves thin distal vessels; used for all reported numbers. |
+| `--mode multicrop` | Runs an `n x n` grid of overlapping crops and fuses the residuals with a pixel-wise minimum. Preserves thin distal vessels. |
 | `--mode full` | One pass per frame at the model's native resolution. Faster; also writes the reconstructed contrast-free frames. |
 | `--sample-step K` | Overrides the number of reverse steps (default `20`, from the config). The paper's acceleration study reports `K = 50` matching the full 1000-step schedule (Dice 0.755), `K = 10` still at 0.753, and a collapse at `K = 2`. |
 
