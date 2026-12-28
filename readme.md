@@ -297,14 +297,13 @@ Here are more results from zero-shot vessel segmentation:
 ## Citation
 
 ```bibtex
-@misc{hao2026tdbm,
-      title={Temporal Diffusion Bridge Model for Vessel Extraction Using Physics-informed Synthetic Data}, 
-      author={Jinkui Hao and Donald R. Cantrell and Ramez Abdalla and Sameer A. Ansari and Bo Zhou},
-      year={2026},
-      eprint={2610.14105},
-      archivePrefix={arXiv},
-      primaryClass={eess.IV},
-      url={https://arxiv.org/abs/2610.14105}, 
+@article{hao2026tdbm,
+  title={Temporal diffusion bridge model for vessel extraction using physics-informed synthetic data},
+  author={Hao, Jinkui and Cantrell, Donald R and Abdalla, Ramez and Ansari, Sameer A and Zhou, Bo},
+  journal={Medical Image Analysis},
+  pages={104439},
+  year={2026},
+  publisher={Elsevier}
 }
 ```
 
