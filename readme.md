@@ -96,7 +96,7 @@ intensity. See [Inference](#inference) for the available options.
 | --- | --- | --- |
 | Synthetic training pairs | `synthetic_data_root` | `data_engine/` (3 steps below) |
 | Real XCA sequences (annealed term) | `real_data_root` | your own data |
-| Validation set with annotations | `val_image_root`, `val_gt_root` | e.g. the public XCA30 benchmark |
+| Validation set with annotations | `val_image_root`, `val_gt_root` | e.g. the public [XCA30](https://github.com/Binjie-Qin/SVS-net) benchmark |
 
 ### Generating synthetic training data
 
@@ -213,8 +213,10 @@ python evaluate.py \
 
 Reports Dice, sensitivity, specificity and accuracy, and writes
 `average_metrics.txt` plus a per-sequence CSV. `--frames` selects which frames of
-each sequence to score; the public XCA30 benchmark annotates the third frame,
-hence index `2`.
+each sequence to score; the public [XCA30](https://github.com/Binjie-Qin/SVS-net) benchmark
+annotates the third frame, hence index `2`. The XCA30 data is not redistributed
+here; please obtain it from the
+[SVS-net repository](https://github.com/Binjie-Qin/SVS-net).
 
 
 
