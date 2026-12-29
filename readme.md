@@ -174,10 +174,16 @@ python inference.py --config config/tdbm.json --checkpoint model_best.pth \
     --mode multicrop --num-crops 3 --crop-size 224 --resize-to 448
 ```
 
-Pretrained weights are released — see the
-([TDBM Checkpoints-single frame version](https://drive.google.com/file/d/1QIe9pZbMrVy2MGCho-rEF7ijL1jXttU-/view?usp=drive_link)).
-Download the checkpoint and pass it via `--checkpoint`, together with the config
-whose `neighbor_num` matches the one it was trained with.
+Pretrained weights are available from the
+[GitHub Releases page](https://github.com/Advanced-AI-in-Medicine-and-Physics-Lab/TDBM/releases/tag/v1.0.0):
+
+```bash
+wget https://github.com/Advanced-AI-in-Medicine-and-Physics-Lab/TDBM/releases/download/v1.0.0/TDBM_single_frame.pth
+```
+
+`TDBM_single_frame.pth` is the single-frame model, so set `"neighbor_num": 1` in
+the config before passing it via `--checkpoint`. If you need the multi-frame
+weights, please contact the authors.
 
 | Flag | Effect |
 | --- | --- |
